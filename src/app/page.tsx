@@ -70,7 +70,7 @@ export default function LandingPage() {
       <MetricCardTen
       animationType="slide-up"
       useInvertedBackground={false}
-      textboxLayout="centered"
+      textboxLayout="default"
       metrics={[
         { id: "m1", title: "Fresh Ingredients", subtitle: "Sourced locally daily", category: "Quality", value: "100%" },
         { id: "m2", title: "Affordable Price", subtitle: "Value for every bite", category: "Pricing", value: "Great" },
