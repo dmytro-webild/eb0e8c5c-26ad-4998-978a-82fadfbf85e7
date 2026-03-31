@@ -71,7 +71,7 @@ export default function LandingPage() {
         },
       ]}
       layoutOrder="default"
-      imageSrc="http://img.b2bpic.net/free-photo/front-view-chef-preparing-pizza_23-2150235805.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/front-view-chef-preparing-pizza_23-2150235805.jpg?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -87,19 +87,19 @@ export default function LandingPage() {
           id: "p1",
           name: "Margherita Supreme",
           price: "₹399",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-fresh-cheese-salad_23-2150096949.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-fresh-cheese-salad_23-2150096949.jpg?_wi=1",
         },
         {
           id: "p2",
           name: "Pepperoni Punch",
           price: "₹499",
-          imageSrc: "http://img.b2bpic.net/free-photo/assorted-meat-pizza-with-jamon-olives_501050-786.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/assorted-meat-pizza-with-jamon-olives_501050-786.jpg?_wi=1",
         },
         {
           id: "p3",
           name: "Garden Veggie",
           price: "₹449",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-vegan-pizza-social-post_23-2151895467.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-vegan-pizza-social-post_23-2151895467.jpg?_wi=1",
         },
       ]}
       title="Featured Pizzas"
@@ -150,7 +150,7 @@ export default function LandingPage() {
           name: "Aarav Sharma",
           role: "Foodie",
           testimonial: "The best crust I have ever had in Lucknow!",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-man-talking-smartphone-cafe_1170-689.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-man-talking-smartphone-cafe_1170-689.jpg?_wi=1",
         },
         {
           id: "2",
@@ -178,7 +178,7 @@ export default function LandingPage() {
           name: "Amit Kumar",
           role: "Pizza Lover",
           testimonial: "Authentic taste that brings me back every week.",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-man-talking-smartphone-cafe_1170-689.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-man-talking-smartphone-cafe_1170-689.jpg?_wi=2",
         },
       ]}
       title="Loved By Locals"

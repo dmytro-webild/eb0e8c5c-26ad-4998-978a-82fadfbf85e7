@@ -60,7 +60,7 @@ export default function LandingPage() {
       title="Get in touch"
       description="Have questions or want to book a table in Lucknow?"
       mediaAnimation="slide-up"
-      imageSrc="http://img.b2bpic.net/free-photo/front-view-chef-preparing-pizza_23-2150235805.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/front-view-chef-preparing-pizza_23-2150235805.jpg?_wi=2"
     />
   </div>
 
