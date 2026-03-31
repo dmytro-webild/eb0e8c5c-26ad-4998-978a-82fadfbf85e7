@@ -83,21 +83,21 @@ export default function LandingPage() {
           name: "Chef Marco",
           role: "Head Pizzaiolo",
           description: "15 years of dough expertise.",
-          imageSrc: "http://img.b2bpic.net/free-photo/pide-with-sausages-bell-pepper-cheese-meat-side-view_141793-12465.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/pide-with-sausages-bell-pepper-cheese-meat-side-view_141793-12465.jpg?_wi=1",
         },
         {
           id: "c2",
           name: "Chef Elena",
           role: "Pastry Head",
           description: "Master of desserts and pasta.",
-          imageSrc: "http://img.b2bpic.net/free-photo/pide-with-sausages-bell-pepper-cheese-meat-side-view_141793-12465.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/pide-with-sausages-bell-pepper-cheese-meat-side-view_141793-12465.jpg?_wi=2",
         },
         {
           id: "c3",
           name: "Chef Rahul",
           role: "Sous Chef",
           description: "Ingredient sourcing expert.",
-          imageSrc: "http://img.b2bpic.net/free-photo/pide-with-sausages-bell-pepper-cheese-meat-side-view_141793-12465.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/pide-with-sausages-bell-pepper-cheese-meat-side-view_141793-12465.jpg?_wi=3",
         },
       ]}
       title="Our Expert Chefs"
