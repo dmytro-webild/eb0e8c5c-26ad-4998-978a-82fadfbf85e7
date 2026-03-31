@@ -87,11 +87,11 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        { id: "1", name: "Aarav Sharma", role: "Foodie", testimonial: "The best crust I have ever had in Lucknow!", imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-man-talking-smartphone-cafe_1170-689.jpg" },
+        { id: "1", name: "Aarav Sharma", role: "Foodie", testimonial: "The best crust I have ever had in Lucknow!", imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-man-talking-smartphone-cafe_1170-689.jpg?_wi=1" },
         { id: "2", name: "Priya Singh", role: "Customer", testimonial: "Fresh, hot, and absolutely delicious. My go-to place.", imageSrc: "http://img.b2bpic.net/free-photo/front-view-young-woman-eating-delicious-pizza_23-2150404791.jpg" },
         { id: "3", name: "Rohan Verma", role: "Pizza Fan", testimonial: "Generous toppings and perfect sauce balance.", imageSrc: "http://img.b2bpic.net/free-photo/front-view-smiley-friends-eating-pizza-outdoors_23-2149872432.jpg" },
         { id: "4", name: "Sana Khan", role: "Local", testimonial: "Five stars! Delivery was fast and quality was high.", imageSrc: "http://img.b2bpic.net/free-photo/young-woman-making-pizza-photo-picnic-concept_169016-23338.jpg" },
-        { id: "5", name: "Amit Kumar", role: "Pizza Lover", testimonial: "Authentic taste that brings me back every week.", imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-man-talking-smartphone-cafe_1170-689.jpg" }
+        { id: "5", name: "Amit Kumar", role: "Pizza Lover", testimonial: "Authentic taste that brings me back every week.", imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-man-talking-smartphone-cafe_1170-689.jpg?_wi=2" }
       ]}
       title="Loved By Locals"
       description="What our hungry customers say."
