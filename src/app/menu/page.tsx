@@ -61,19 +61,19 @@ export default function LandingPage() {
           id: "m1",
           name: "Margherita",
           price: "₹399",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-fresh-cheese-salad_23-2150096949.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-fresh-cheese-salad_23-2150096949.jpg?_wi=2",
         },
         {
           id: "m2",
           name: "Pepperoni",
           price: "₹499",
-          imageSrc: "http://img.b2bpic.net/free-photo/assorted-meat-pizza-with-jamon-olives_501050-786.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/assorted-meat-pizza-with-jamon-olives_501050-786.jpg?_wi=2",
         },
         {
           id: "m3",
           name: "Veggie Feast",
           price: "₹449",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-vegan-pizza-social-post_23-2151895467.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-vegan-pizza-social-post_23-2151895467.jpg?_wi=2",
         },
       ]}
       title="Our Full Menu"
