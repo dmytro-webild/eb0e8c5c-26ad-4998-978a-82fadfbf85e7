@@ -57,7 +57,7 @@ export default function LandingPage() {
         name: "Classic Margherita",
         price: "₹399",
         rating: 5,
-        imageSrc: "http://img.b2bpic.net/free-photo/delicious-fresh-cheese-salad_23-2150096949.jpg",
+        imageSrc: "http://img.b2bpic.net/free-photo/delicious-fresh-cheese-salad_23-2150096949.jpg?_wi=3",
       }}
     />
   </div>
